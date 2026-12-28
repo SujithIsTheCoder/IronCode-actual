@@ -1,0 +1,7 @@
+{
+  "appId": "com.ironcode.app",
+  "appName": "Ironcode",
+  "webDir": "www",
+  "backgroundColor": "#101014",
+  "android": { "allowMixedContent": false }
+}
